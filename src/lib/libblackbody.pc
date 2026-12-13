@@ -1,0 +1,11 @@
+# pkg-config file
+
+prefix=/usr/local
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+NAME: libblackbody
+Description: Black-body radiation library
+Version: 0.1.0
+Libs: -L${libdir} -lblackbody -lm
+Cflags: -I${includedir}
